@@ -1,0 +1,20 @@
+; Godot 4.3+ Forward+ stylized watercolor & depth-ink shader showcase
+config_version=5
+
+[application]
+
+config/name="Godot 4 Watercolor & Depth-Ink Shaders"
+run/main_scene="res://demo/WatercolorShowcase.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/msaa_3d=2
