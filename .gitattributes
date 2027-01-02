@@ -1,0 +1,4 @@
+# Export only addons/watercolor_ink/ for Godot Asset Library (Shaders category) & GitHub archive ZIPs
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore
